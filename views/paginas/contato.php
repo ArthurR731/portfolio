@@ -1,12 +1,37 @@
-<section class="pagina-interna" aria-labelledby="titulo-pagina">
+
+<section class="pagina-interna">
     <span class="etiqueta">CONTATO</span>
-    <h1 id="titulo-pagina"><?= htmlspecialchars($pagina['titulo'], ENT_QUOTES, 'UTF-8') ?></h1>
-    <p class="introducao"><?= htmlspecialchars($pagina['descricao'], ENT_QUOTES, 'UTF-8') ?></p>
+    <h1>Vamos <span class="destaque">conversar?</span></h1>
+    <p class="introducao">
+        Entre em contato comigo através do formulário abaixo.
+    </p>
+
+    <form class="form-contato" action="#" method="post">
+        <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+        </div>
+
+        <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@email.com" required>
+        </div>
+
+        <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+        </div>
+
+        <button type="submit" class="botao">Enviar mensagem →</button>
+    </form>
 
     <div class="painel">
-        <h2>Entre em contato</h2>
-        <p>Esta área é ilustrativa. Substitua o endereço abaixo pelo contato real do seu projeto.</p>
-        <p><strong>E-mail de exemplo:</strong> contato@example.com</p>
-        <p class="nota">Este mini site não envia mensagens e não utiliza banco de dados.</p>
+        <h2>Minhas redes</h2>
+        <p>
+            GitHub:
+            <a href="https://github.com/ArthurR731" target="_blank">
+                github.com/ArthurR731
+            </a>
+        </p>
     </div>
 </section>

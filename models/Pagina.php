@@ -1,5 +1,4 @@
 <?php
-// MODEL: disponibiliza os dados das páginas.
 class Pagina
 {
     public function buscar(string $slug): ?array
@@ -7,18 +6,18 @@ class Pagina
         $paginas = [
             'inicio' => [
                 'slug' => 'inicio',
-                'titulo' => 'Olá, mundo!',
-                'descricao' => 'Um mini site demonstrando o padrão MVC com PHP puro.'
+                'titulo' => 'Olá, sou Arthur Rocha',
+                'descricao' => 'Estudante de tecnologia e desenvolvedor web em formação. Conheça meus projetos e habilidades.'
             ],
             'sobre' => [
                 'slug' => 'sobre',
-                'titulo' => 'Sobre o projeto',
-                'descricao' => 'Conheça como Model, View e Controller trabalham juntos.'
+                'titulo' => 'Sobre mim',
+                'descricao' => 'Conheça minha trajetória, meus conhecimentos e meus objetivos na área da tecnologia.'
             ],
             'contato' => [
                 'slug' => 'contato',
-                'titulo' => 'Contato',
-                'descricao' => 'Uma terceira página para demonstrar a navegação.'
+                'titulo' => 'Vamos conversar?',
+                'descricao' => 'Entre em contato comigo e conheça mais sobre meu trabalho.'
             ]
         ];
 

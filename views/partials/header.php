@@ -1,6 +1,7 @@
+
 <header class="cabecalho">
     <div class="container barra-navegacao">
-        <a class="marca" href="?pagina=inicio" aria-label="Mini Site MVC: página inicial">PHP<span>MVC</span></a>
+        <a class="marca" href="?pagina=inicio">Arthur<span>.Dev</span></a>
 
         <nav aria-label="Navegação principal">
             <ul class="menu">
